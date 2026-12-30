@@ -7,12 +7,24 @@
 | `GENRES/` | Genre conventions, combinations, audience expectations |
 | `VIDEO-REFERENCES/` | Curated video links, timecodes, and practical breakdowns |
 | `AI-WORKFLOWS/` | Tool evaluation, image/video/audio workflows, prompts |
+| `AI-WORKFLOWS/CINEMATIC-PROMPT-PIPELINE/` | Three.js previs, visual-style analysis, character sheets, and timed video prompts |
 | `VISUAL-DIRECTION/` | Camera, lighting, composition, palette, VFX |
 | `AUDIO/` | Voice, dialogue, music, ambience, sound design |
 | `PRODUCTION/` | Scene breakdown, shot list, scheduling, budget |
 | `RIGHTS-AND-SOURCES/` | Research citations, license and asset provenance |
 | `FILM-PROJECTS/` | Actual film development and production |
 | `TEMPLATES/` | Standard document formats |
+
+## Cinematic prompt pipeline
+1. Prepare a safe Three.js and FFmpeg project environment.
+2. Analyse up to three authorised style-reference videos and document the findings in `style.md`.
+3. Build a low-detail Three.js previs to validate geography, scale, lens, camera paths, movement, and timing.
+4. Create character, prop, and location sheets with stable reference identities.
+5. Convert the previs into timed, shot-by-shot video prompts.
+6. Generate and review clips, checking continuity, model limits, sound, and rights.
+7. Keep AI-generated media and large renders outside ordinary Git history; track them in asset manifests.
+
+Start at [Cinematic Prompt Pipeline](AI-WORKFLOWS/CINEMATIC-PROMPT-PIPELINE/README.md).
 
 ## Video reference workflow
 1. Add the original video URL to `VIDEO-REFERENCES/VIDEO-CATALOG.md`.
