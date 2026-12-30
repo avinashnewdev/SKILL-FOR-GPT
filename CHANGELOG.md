@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.0 — Cinematic Prompt Pipeline
+- Added English workflow prompts for computer setup, authorised reference-video style extraction, and style.md creation.
+- Added Three.js previs, numeric camera blocking, FFmpeg export, and shot-by-shot video prompting guidance.
+- Added translated character, prop, and location reference-sheet prompts.
+- Added a complete eight-shot giant-gorilla coastal-city example.
+- Added two Tokyo short-film prompt examples.
+- Added a reusable reference-bank session prompt and visual-style selection checklist.
+- Updated AI operating instructions, skill, master index, and tool register.
+- Documented Claude Opus 5.6 and Meta Muse Video 2 as optional proprietary services, not free/open-source local tools.
+
 ## 0.2.0 — Video reference library
 - Added a dedicated video reference catalog and category folders.
 - Added reusable video reference and scene-analysis templates.
