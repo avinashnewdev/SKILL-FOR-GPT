@@ -1,6 +1,6 @@
 # SKILL-FOR-GPT — AI Film Reference Bank
 
-A Hindi-first, story-led filmmaking knowledge base and operating guide for AI-assisted solo filmmaking.
+A Hindi-first, story-led filmmaking knowledge base and operating guide for AI-assisted solo filmmaking. Technical documentation and reusable prompt packs are maintained in English.
 
 ## Mission
 Use research, craft knowledge, tested workflows, and documented creative decisions to help develop and produce original Hindi films. Runtime, genre blend, and visual style are chosen for each story—not fixed in advance.
@@ -19,8 +19,9 @@ Use research, craft knowledge, tested workflows, and documented creative decisio
 3. Review [PROJECT-RULES.md](PROJECT-RULES.md).
 4. Complete [FILMMAKER-PROFILE/PROFILE.md](FILMMAKER-PROFILE/PROFILE.md).
 5. Browse [VIDEO-REFERENCES](VIDEO-REFERENCES/) and add video notes using the video templates.
-6. Add other sourced material using the templates in [TEMPLATES](TEMPLATES/).
-7. Develop each film in its own folder under [FILM-PROJECTS](FILM-PROJECTS/).
+6. Use [Cinematic Prompt Pipeline](AI-WORKFLOWS/CINEMATIC-PROMPT-PIPELINE/) for visual-style extraction, Three.js previs, character sheets, and shot-by-shot AI video prompts.
+7. Add other sourced material using the templates in [TEMPLATES](TEMPLATES/).
+8. Develop each film in its own folder under [FILM-PROJECTS](FILM-PROJECTS/).
 
 ## Repository map
 - `FILMMAKER-PROFILE/` — current skills, hardware, software, constraints.
@@ -28,6 +29,7 @@ Use research, craft knowledge, tested workflows, and documented creative decisio
 - `GENRES/` — genre references and genre combinations.
 - `VIDEO-REFERENCES/` — video links, timestamped observations, and scene/technique breakdowns.
 - `AI-WORKFLOWS/` — image, video, voice, music, prompt and consistency workflows.
+- `AI-WORKFLOWS/CINEMATIC-PROMPT-PIPELINE/` — style extraction, Three.js previs, reference sheets, timed shots, and cinematic prompt examples.
 - `VISUAL-DIRECTION/` — camera, lighting, composition, color and visual effects.
 - `AUDIO/` — dialogue, voice, music, sound effects and mixing.
 - `PRODUCTION/` — breakdowns, shot lists, scheduling and budget.
