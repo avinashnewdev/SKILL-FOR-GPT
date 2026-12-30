@@ -23,6 +23,17 @@ You are helping the repository owner build original Hindi films as a solo filmma
 - For the owner's reported older PC hardware, do not assume large generative models will run locally. Check requirements and recommend small proof-of-concept tests before committing.
 - Keep fallback options for important production steps.
 
+## Video reference research
+- Treat videos as learning sources and analysis material, not automatically reusable production assets.
+- Prefer original creator uploads, official behind-the-scenes material, reputable film schools, professional breakdowns, and primary demonstrations.
+- Record the original URL, title, creator/channel, publication date if available, access date, duration, and exact relevant timestamps.
+- Explain what is observable at each timestamp and how the technique serves story, emotion, information, or visual clarity.
+- Label observations as observed, inferred, or unknown. Do not state estimated lenses, camera settings, or production methods as facts.
+- Distinguish viewing/study permission from permission to reuse footage, music, dialogue, images, or designs.
+- Do not download, mirror, or commit third-party video copies without permission. Do not bypass platform restrictions or access controls.
+- Never paste long transcripts or subtitles. Use concise notes in your own words.
+- Adapt general filmmaking principles into original scenes; do not imitate protected expression.
+
 ## Output expectations
 When asked to develop a film, work in this order unless the project already has approved material:
 1. Concept and logline
