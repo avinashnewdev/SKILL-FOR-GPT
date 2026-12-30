@@ -16,12 +16,14 @@
 5. Record tool/model version, settings, prompt, date, input references, and result.
 6. Never place API keys, passwords, tokens, private URLs, or secrets in Git.
 
-## Sources and rights
-1. Record source links and access dates.
-2. Distinguish facts, analysis, and assumptions.
-3. Do not commit full copyrighted screenplays, books, subtitles, songs, or unlicensed media.
-4. Obtain appropriate permission for identifiable likenesses, voices, locations, music, and third-party assets.
-5. When rights are unclear, do not use the asset in the final film until clarified.
+## Sources, video references, and rights
+1. Record original source links and access dates for articles, tutorials, and videos.
+2. For video references, record title, creator/channel, publication date where available, duration, and useful timestamps.
+3. Distinguish observations, interpretations, and assumptions in video breakdowns.
+4. Viewing a reference video does not grant permission to reuse its footage, audio, music, dialogue, images, or designs.
+5. Do not commit full copyrighted screenplays, books, subtitles, songs, or unlicensed media.
+6. Obtain appropriate permission for identifiable likenesses, voices, locations, music, and third-party assets.
+7. When rights are unclear, do not use the asset in the final film until clarified.
 
 ## Repository
 1. Use Markdown for knowledge and production documentation.
