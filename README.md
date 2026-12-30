@@ -18,13 +18,15 @@ Use research, craft knowledge, tested workflows, and documented creative decisio
 2. Read [SKILL.md](SKILL.md) for the filmmaking workflow.
 3. Review [PROJECT-RULES.md](PROJECT-RULES.md).
 4. Complete [FILMMAKER-PROFILE/PROFILE.md](FILMMAKER-PROFILE/PROFILE.md).
-5. Add sourced material using the templates in [TEMPLATES](TEMPLATES/).
-6. Develop each film in its own folder under [FILM-PROJECTS](FILM-PROJECTS/).
+5. Browse [VIDEO-REFERENCES](VIDEO-REFERENCES/) and add video notes using the video templates.
+6. Add other sourced material using the templates in [TEMPLATES](TEMPLATES/).
+7. Develop each film in its own folder under [FILM-PROJECTS](FILM-PROJECTS/).
 
 ## Repository map
 - `FILMMAKER-PROFILE/` — current skills, hardware, software, constraints.
-- `KNOWLEDGE/` — storytelling, screenwriting, directing, cinematography, editing, sound.
+- `KNOWLEDGE/` — film craft and storytelling principles.
 - `GENRES/` — genre references and genre combinations.
+- `VIDEO-REFERENCES/` — video links, timestamped observations, and scene/technique breakdowns.
 - `AI-WORKFLOWS/` — image, video, voice, music, prompt and consistency workflows.
 - `VISUAL-DIRECTION/` — camera, lighting, composition, color and visual effects.
 - `AUDIO/` — dialogue, voice, music, sound effects and mixing.
@@ -35,6 +37,9 @@ Use research, craft knowledge, tested workflows, and documented creative decisio
 
 ## Public repository notice
 This repository is public. Do not commit passwords, API keys, private personal data, private scripts, unlicensed copyrighted material, or confidential production assets.
+
+## Video references and copyright
+Store links to original video pages and your own concise analysis. A right to view a video is not permission to reuse its footage, audio, music, dialogue, images, or designs. Record reuse rights separately.
 
 ## Large files
 Keep raw footage, renders, audio masters, and large generated media outside ordinary Git history. Track them with asset IDs and storage references in each project's manifest.
