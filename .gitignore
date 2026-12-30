@@ -1,0 +1,25 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+credentials/
+secrets/
+*.pem
+*.key
+
+# Large media files: keep outside ordinary Git history
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.flac
+*.psd
+*.exr
+*.tif
+*.tiff
+raw-footage/
+renders/
+cache/
+temp/
+tmp/
